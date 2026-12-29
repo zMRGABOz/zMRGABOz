@@ -1,8 +1,8 @@
 # Hola, soy Gabriel Castillo
 
-Estudiante de 5.º año de **Ingeniería Civil Informática** en la **Universidad de Concepción** (Concepción, Chile), en búsqueda de **práctica profesional** en desarrollo de software, desarrollo móvil (Android) o DevOps/Cloud.
+Estudiante de 5.º año de **Ingeniería Civil Informática** en la **Universidad de Concepción** (Concepción, Chile), en búsqueda de **práctica profesional** en **Deep Learning / Ciencia de Datos**, desarrollo de software, desarrollo móvil (Android) o DevOps/Cloud.
 
-Me enfoco en construir sistemas reproducibles, bien probados y mantenibles: desde aplicaciones móviles nativas y servicios geoespaciales hasta pipelines de integración continua y despliegues en la nube.
+Me enfoco en construir sistemas reproducibles, bien probados y mantenibles: desde aplicaciones móviles nativas y servicios geoespaciales hasta pipelines de integración continua y despliegues en la nube, sumando además aportes en proyectos de **Deep Learning** (visión por computador e imágenes hiperespectrales) y **Análisis de Datos**.
 
 ---
 
